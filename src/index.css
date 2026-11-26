@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette — PERUMAHAN Brand System */
+  --color-forest: #173F35;
+  --color-forest-dark: #102D26;
+  --color-forest-light: #1F5145;
+  --color-emerald: #285C49;
+  --color-emerald-light: #35755E;
+  --color-gold: #D8B978;
+  --color-gold-dark: #BFA05E;
+  --color-gold-light: #E8D4A6;
+  --color-warm-white: #F5F4EF;
+  --color-warm-stone: #EAE8DF;
+  --color-charcoal: #242B28;
+  --color-muted: #5A6560;
+  --color-surface: #FFFFFF;
+
+  /* Typography */
+  --font-heading: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Subtle Architectural Shadows */
+  --shadow-card: 0 2px 12px -2px rgba(23, 63, 53, 0.06), 0 1px 3px 0 rgba(23, 63, 53, 0.04);
+  --shadow-card-hover: 0 14px 32px -8px rgba(23, 63, 53, 0.12), 0 4px 10px -2px rgba(23, 63, 53, 0.06);
+  --shadow-floating: 0 20px 44px -12px rgba(23, 63, 53, 0.16), 0 4px 12px -2px rgba(23, 63, 53, 0.06);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-charcoal);
+    background-color: var(--color-warm-white);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-warm-white);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7c5bc;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-emerald);
+}
