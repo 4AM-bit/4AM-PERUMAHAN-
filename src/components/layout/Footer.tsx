@@ -28,7 +28,7 @@ export function Footer() {
           <div className="lg:col-span-4 space-y-5">
             <BrandLogo variant="light" />
             <p className="max-w-sm text-sm leading-relaxed text-white/75">
-              Developer properti modern yang menghadirkan kawasan hunian tropis berkelanjutan dengan sistem reservasi digital yang transparan, aman, dan terverifikasi.
+              <strong className="text-white">Hunian Nyaman, Masa Depan Lebih Baik.</strong> Developer properti modern yang menghadirkan kawasan hunian tropis berkelanjutan dengan sistem reservasi digital yang transparan, aman, dan terverifikasi.
             </p>
             <div className="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-white/5 px-3.5 py-1.5 text-xs text-gold">
               <span className="h-2 w-2 rounded-full bg-gold" aria-hidden="true" />
