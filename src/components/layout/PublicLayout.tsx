@@ -2,6 +2,7 @@ import { Outlet } from 'react-router-dom';
 import { DemoModeBanner } from '@/components/common/DemoModeBanner';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
+import { ChatBot } from '@/components/common/ChatBot';
 
 export function PublicLayout() {
   return (
@@ -12,6 +13,8 @@ export function PublicLayout() {
         <Outlet />
       </main>
       <Footer />
+      <ChatBot />
     </div>
   );
 }
+
